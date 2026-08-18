@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "autoplans",
+  "owner": {
+    "name": "AutoPlansDev",
+    "url": "https://autoplans.dev"
+  },
+  "plugins": [
+    {
+      "name": "autoplans",
+      "source": "./autoplans",
+      "description": "Plan, track and close out software work on autoplans.dev without leaving Claude Code.",
+      "category": "project-management",
+      "keywords": ["tasks", "planning", "project-management", "mcp", "autoplans"]
+    }
+  ]
+}

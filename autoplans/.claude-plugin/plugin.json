@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "autoplans",
+  "displayName": "Autoplans.dev",
+  "version": "0.1.0",
+  "description": "Plan, track, and close out software work on autoplans.dev without leaving Claude Code.",
+  "author": {
+    "name": "AutoPlansDev",
+    "url": "https://autoplans.dev"
+  },
+  "homepage": "https://autoplans.dev",
+  "repository": "https://github.com/mohamedgb00714/autoplans.dev",
+  "license": "MIT",
+  "keywords": ["project-management", "tasks", "planning", "mcp", "autoplans"],
+  "userConfig": {
+    "api_token": {
+      "type": "string",
+      "title": "Autoplans API key",
+      "description": "Create one at autoplans.dev → Settings → API Keys.",
+      "sensitive": true,
+      "required": true
+    },
+    "api_endpoint": {
+      "type": "string",
+      "title": "MCP endpoint",
+      "description": "Change only if you self-host autoplans.dev.",
+      "required": false,
+      "default": "https://autoplans.dev/api/v1/mcp"
+    }
+  }
+}

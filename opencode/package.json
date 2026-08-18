@@ -1,0 +1,40 @@
+{
+  "name": "opencode-autoplans",
+  "version": "0.1.0",
+  "description": "OpenCode plugin for autoplans.dev \u2014 project and task tracking inside your coding session",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "autoplans",
+    "tasks",
+    "project-management"
+  ],
+  "license": "MIT",
+  "homepage": "https://autoplans.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mohamedgb00714/autoplans.dev.git",
+    "directory": "packages/opencode-plugin"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "*"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "*",
+    "@types/node": "^24.9.2",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf node_modules"
+  }
+}

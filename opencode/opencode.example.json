@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": ["opencode-autoplans"],
+  "mcp": {
+    "autoplans": {
+      "type": "remote",
+      "url": "https://autoplans.dev/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer {env:AUTOPLANS_API_KEY}"
+      }
+    }
+  }
+}
